@@ -1,0 +1,3 @@
+python -m venv croppest
+
+croppest\Scripts\activate

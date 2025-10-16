@@ -1,0 +1,42 @@
+# Core Python dependencies
+numpy
+pandas
+matplotlib
+seaborn
+opencv-python
+scikit-learn
+tqdm
+PyYAML
+
+# Deep Learning Framework
+tensorflow
+# or, if you plan to use PyTorch instead:
+# torch
+# torchvision
+# torchaudio
+
+# Model and Image Handling
+keras
+Pillow
+albumentations
+imgaug
+requests
+
+# Project Structure and Config Management
+python-box
+ensure==1.0.2
+
+# Logging and Utilities
+dvc
+joblib
+notebook
+
+# Web / API (for serving or demo)
+Flask
+Flask-Cors
+gunicorn
+# OR, if you plan Streamlit frontend:
+# streamlit
+
+# File/Directory Utilities
+pathlib

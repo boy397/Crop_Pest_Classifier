@@ -1,0 +1,20 @@
+data_ingestion:
+  root_dir: artifacts/data_ingestion
+  source_URL: "https://github.com/boy397/Images/raw/refs/heads/main/Crop_Disease.zip"
+  local_data_file: artifacts/data_ingestion/Crop_Disease.zip
+  unzip_dir: artifacts/data_ingestion
+
+prepare_base_model:
+  raw_data_dir: artifacts/data_ingestion/Crop_Disease
+  processed_data_dir: artifacts/prepare_base_model
+  img_size: 224
+  test_size: 0.1
+  val_size: 0.2
+
+cnn_model:
+  input_shape: [224, 224, 3]
+  batch_size: 32
+  epochs: 20
+  learning_rate: 0.001
+  model_dir: artifacts/models
+  model_name: crop_pest_classifier.h5
